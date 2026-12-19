@@ -70,7 +70,7 @@ wisata_purbalingga/
 │   └── ulasan.php
 │
 ├── index.php
-├── koneksi.php
+├── config.php
 ├── register.php
 ├── buat_akun.php
 └── logout.php
