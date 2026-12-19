@@ -13,7 +13,7 @@ if (($_SESSION["role"] ?? "") !== "admin") {
     exit;
 }
 
-require_once '../koneksi.php';
+require_once '../config.php';
 
 $nama_admin = $_SESSION["nama"] ?? $_SESSION["username"] ?? "Admin";
 
